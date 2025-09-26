@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Placement Dashboard</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="bg-gray-100 font-sans">
+
+<div class="flex h-screen">
+
+  <!-- Sidebar -->
+  <aside class="w-64 bg-gray-900 text-white flex flex-col">
+    <div class="p-6 text-2xl font-bold flex items-center gap-2 border-b border-gray-700">
+      <i class="fa-solid fa-building"></i> Placement Dept
+    </div>
+    <nav class="flex-1 p-4">
+      <ul class="space-y-4">
+        <li><a href="index.html" class="flex items-center gap-3 p-3 rounded-md hover:bg-gray-700"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="#" id="dashboardBtn" class="flex items-center gap-3 p-3 rounded-md hover:bg-gray-700"><i class="fa-solid fa-gauge"></i> Dashboard</a></li>
+        <li><a href="#" id="manageOpportunitiesBtn" class="flex items-center gap-3 p-3 rounded-md hover:bg-gray-700"><i class="fa-solid fa-briefcase"></i> Manage Opportunities</a></li>
+        <li><a href="#" id="applicationsBtn" class="flex items-center gap-3 p-3 rounded-md hover:bg-gray-700"><i class="fa-solid fa-file-lines"></i> Applications</a></li>
+        <li><a href="#" id="companiesVisitedBtn" class="flex items-center gap-3 p-3 rounded-md hover:bg-gray-700"><i class="fa-solid fa-building-circle-check"></i> Companies Visited</a></li>
+        <li><a href="#" class="flex items-center gap-3 p-3 rounded-md hover:bg-gray-700"><i class="fa-solid fa-chart-line"></i> Analytics</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="flex-1 flex flex-col">
+
+    <!-- Top Navbar -->
+    <header class="bg-white shadow-md p-4 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <i class="fa-solid fa-building text-3xl text-gray-700"></i>
+        <span class="text-xl font-semibold text-gray-700">Placement Department</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <span class="text-gray-700 font-medium">Welcome, Alex Johnson</span>
+        <button class="bg-red-500 text-white px-3 py-1 rounded hover:bg-red-600">Logout</button>
+      </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="p-6 space-y-6 overflow-y-auto">
+
+      <!-- Dashboard Section -->
+      <div id="dashboardSection">
+        <h2 class="text-xl font-semibold text-gray-700 mb-4">Dashboard</h2>
+
+        <!-- Top Stats -->
+        <div class="grid grid-cols-1 sm:grid-cols-4 gap-6 mb-6">
+          <div class="bg-gray-300 rounded-lg shadow p-4 flex flex-col items-center">
+            <i class="fa-solid fa-building text-3xl mb-2 text-gray-700"></i>
+            <span class="font-semibold text-gray-800">Companies Visiting</span>
+            <span class="text-gray-700 mt-1">15</span>
+          </div>
+          <div class="bg-gray-300 rounded-lg shadow p-4 flex flex-col items-center">
+            <i class="fa-solid fa-file-lines text-3xl mb-2 text-gray-700"></i>
+            <span class="font-semibold text-gray-800">Total Applications</span>
+            <span class="text-gray-700 mt-1">120</span>
+          </div>
+          <div class="bg-gray-300 rounded-lg shadow p-4 flex flex-col items-center">
+            <i class="fa-solid fa-check text-3xl mb-2 text-gray-700"></i>
+            <span class="font-semibold text-gray-800">Shortlisted</span>
+            <span class="text-gray-700 mt-1">40</span>
+          </div>
+          <div class="bg-gray-300 rounded-lg shadow p-4 flex flex-col items-center">
+            <i class="fa-solid fa-chart-line text-3xl mb-2 text-gray-700"></i>
+            <span class="font-semibold text-gray-800">Placement Rate</span>
+            <span class="text-gray-700 mt-1">35%</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Manage Opportunities Section -->
+      <div id="manageOpportunitiesSection" class="hidden">
+        <h2 class="text-xl font-semibold text-gray-700 mb-4">Manage Opportunities</h2>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+          <div class="bg-gray-200 rounded-lg shadow p-4 hover:shadow-lg transition">
+            <div class="flex justify-between items-center mb-2">
+              <h3 class="font-semibold text-gray-800">Infosys - Software Engineer</h3>
+              <button class="bg-blue-500 text-white px-2 py-1 rounded hover:bg-blue-600">Edit</button>
+            </div>
+            <p class="text-gray-700 mb-1"><strong>Location:</strong> Bangalore</p>
+            <p class="text-gray-700 mb-1"><strong>Type:</strong> Placement</p>
+            <p class="text-gray-700 mb-1"><strong>Required Skills:</strong> Python, SQL, Java</p>
+            <p class="text-gray-700"><strong>Applicants with Skills:</strong> 25</p>
+          </div>
+
+          <div class="bg-gray-200 rounded-lg shadow p-4 hover:shadow-lg transition">
+            <div class="flex justify-between items-center mb-2">
+              <h3 class="font-semibold text-gray-800">TCS - Data Analyst</h3>
+              <button class="bg-blue-500 text-white px-2 py-1 rounded hover:bg-blue-600">Edit</button>
+            </div>
+            <p class="text-gray-700 mb-1"><strong>Location:</strong> Mumbai</p>
+            <p class="text-gray-700 mb-1"><strong>Type:</strong> Internship</p>
+            <p class="text-gray-700 mb-1"><strong>Required Skills:</strong> Excel, SQL, Tableau</p>
+            <p class="text-gray-700"><strong>Applicants with Skills:</strong> 18</p>
+          </div>
+
+          <div class="bg-gray-200 rounded-lg shadow p-4 hover:shadow-lg transition">
+            <div class="flex justify-between items-center mb-2">
+              <h3 class="font-semibold text-gray-800">Wipro - Cloud Analyst</h3>
+              <button class="bg-blue-500 text-white px-2 py-1 rounded hover:bg-blue-600">Edit</button>
+            </div>
+            <p class="text-gray-700 mb-1"><strong>Location:</strong> Hyderabad</p>
+            <p class="text-gray-700 mb-1"><strong>Type:</strong> Placement</p>
+            <p class="text-gray-700 mb-1"><strong>Required Skills:</strong> Cloud, AWS, Python</p>
+            <p class="text-gray-700"><strong>Applicants with Skills:</strong> 30</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Applications Section -->
+      <div id="applicationsSection" class="hidden">
+        <h2 class="text-xl font-semibold text-gray-700 mb-4">Applications</h2>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+          <div class="bg-gray-200 rounded-lg shadow p-4 hover:shadow-lg transition">
+            <h3 class="font-semibold text-gray-800 mb-2">Infosys - Software Engineer Applicants</h3>
+            <table class="w-full border-collapse text-left">
+              <thead>
+                <tr class="bg-gray-300">
+                  <th class="p-2 border-b">Student Name</th>
+                  <th class="p-2 border-b">Skills</th>
+                  <th class="p-2 border-b">CGPA</th>
+                  <th class="p-2 border-b">Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="hover:bg-gray-300">
+                  <td class="p-2">John Doe</td>
+                  <td class="p-2">Python, SQL</td>
+                  <td class="p-2">8.5</td>
+                  <td class="p-2">
+                    <button class="bg-green-500 text-white px-2 py-1 rounded mr-1 hover:bg-green-600">Accept</button>
+                    <button class="bg-red-500 text-white px-2 py-1 rounded hover:bg-red-600">Reject</button>
+                  </td>
+                </tr>
+                <tr class="hover:bg-gray-300">
+                  <td class="p-2">Jane Smith</td>
+                  <td class="p-2">Java, SQL</td>
+                  <td class="p-2">9.0</td>
+                  <td class="p-2">
+                    <button class="bg-green-500 text-white px-2 py-1 rounded mr-1 hover:bg-green-600">Accept</button>
+                    <button class="bg-red-500 text-white px-2 py-1 rounded hover:bg-red-600">Reject</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="bg-gray-200 rounded-lg shadow p-4 hover:shadow-lg transition">
+            <h3 class="font-semibold text-gray-800 mb-2">TCS - Data Analyst Applicants</h3>
+            <table class="w-full border-collapse text-left">
+              <thead>
+                <tr class="bg-gray-300">
+                  <th class="p-2 border-b">Student Name</th>
+                  <th class="p-2 border-b">Skills</th>
+                  <th class="p-2 border-b">CGPA</th>
+                  <th class="p-2 border-b">Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="hover:bg-gray-300">
+                  <td class="p-2">Alice Brown</td>
+                  <td class="p-2">Excel, SQL</td>
+                  <td class="p-2">8.8</td>
+                  <td class="p-2">
+                    <button class="bg-green-500 text-white px-2 py-1 rounded mr-1 hover:bg-green-600">Accept</button>
+                    <button class="bg-red-500 text-white px-2 py-1 rounded hover:bg-red-600">Reject</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Companies Visited Section -->
+      <div id="companiesVisitedSection" class="hidden">
+        <h2 class="text-xl font-semibold text-gray-700 mb-4">Companies Visited Last Year</h2>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <div class="bg-gray-200 rounded-lg shadow p-4 hover:shadow-lg transition">
+            <h3 class="font-semibold text-gray-800 mb-2">Infosys</h3>
+            <p class="text-gray-700 mb-1"><strong>Date of Visit:</strong> 2024-09-20</p>
+            <p class="text-gray-700 mb-1"><strong>Role:</strong> Software Engineer</p>
+            <p class="text-gray-700"><strong>Students Hired:</strong> 15</p>
+          </div>
+
+          <div class="bg-gray-200 rounded-lg shadow p-4 hover:shadow-lg transition">
+            <h3 class="font-semibold text-gray-800 mb-2">TCS</h3>
+            <p class="text-gray-700 mb-1"><strong>Date of Visit:</strong> 2024-10-05</p>
+            <p class="text-gray-700 mb-1"><strong>Role:</strong> Data Analyst</p>
+            <p class="text-gray-700"><strong>Students Hired:</strong> 12</p>
+          </div>
+
+          <div class="bg-gray-200 rounded-lg shadow p-4 hover:shadow-lg transition">
+            <h3 class="font-semibold text-gray-800 mb-2">Wipro</h3>
+            <p class="text-gray-700 mb-1"><strong>Date of Visit:</strong> 2024-09-30</p>
+            <p class="text-gray-700 mb-1"><strong>Role:</strong> Cloud Analyst</p>
+            <p class="text-gray-700"><strong>Students Hired:</strong> 10</p>
+          </div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+</div>
+
+<script>
+  const dashboardBtn = document.getElementById('dashboardBtn');
+  const manageOpportunitiesBtn = document.getElementById('manageOpportunitiesBtn');
+  const applicationsBtn = document.getElementById('applicationsBtn');
+  const companiesVisitedBtn = document.getElementById('companiesVisitedBtn');
+
+  const dashboardSection = document.getElementById('dashboardSection');
+  const manageOpportunitiesSection = document.getElementById('manageOpportunitiesSection');
+  const applicationsSection = document.getElementById('applicationsSection');
+  const companiesVisitedSection = document.getElementById('companiesVisitedSection');
+
+  dashboardBtn.addEventListener('click', () => {
+    dashboardSection.classList.remove('hidden');
+    manageOpportunitiesSection.classList.add('hidden');
+    applicationsSection.classList.add('hidden');
+    companiesVisitedSection.classList.add('hidden');
+  });
+
+  manageOpportunitiesBtn.addEventListener('click', () => {
+    manageOpportunitiesSection.classList.remove('hidden');
+    dashboardSection.classList.add('hidden');
+    applicationsSection.classList.add('hidden');
+    companiesVisitedSection.classList.add('hidden');
+  });
+
+  applicationsBtn.addEventListener('click', () => {
+    applicationsSection.classList.remove('hidden');
+    dashboardSection.classList.add('hidden');
+    manageOpportunitiesSection.classList.add('hidden');
+    companiesVisitedSection.classList.add('hidden');
+  });
+
+  companiesVisitedBtn.addEventListener('click', () => {
+    companiesVisitedSection.classList.remove('hidden');
+    dashboardSection.classList.add('hidden');
+    manageOpportunitiesSection.classList.add('hidden');
+    applicationsSection.classList.add('hidden');
+  });
+</script>
+
+</body>
+</html>
+

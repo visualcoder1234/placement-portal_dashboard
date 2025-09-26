@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Placement Portal</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="bg-gradient-to-r from-blue-900 via-blue-700 to-blue-500 flex items-center justify-center min-h-screen">
+
+  <div class="bg-white rounded-2xl shadow-2xl p-10 max-w-4xl w-full">
+    <!-- Header -->
+    <div class="flex items-center justify-center mb-8">
+      <img src="https://upload.wikimedia.org/wikipedia/en/0/04/Nitte_logo.png" alt="NITTE Logo" class="h-14 mr-3">
+      <h1 class="text-2xl font-bold text-gray-800">Campus Placement Portal</h1>
+    </div>
+
+    <!-- Role Options -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+      
+      <!-- Student Login -->
+      <div onclick="location.href='student_login.html'" 
+           class="cursor-pointer bg-gradient-to-r from-green-500 to-green-700 text-white p-8 rounded-xl shadow-lg transform hover:scale-105 transition duration-300">
+        <i class="fa-solid fa-user-graduate text-5xl mb-4"></i>
+        <h2 class="text-xl font-semibold">Student Login</h2>
+        <p class="text-sm mt-2 text-green-100">Access internships, placements, and resume tracking</p>
+      </div>
+
+      <!-- Placement Dept Login -->
+      <div onclick="location.href='placement_dashboard.html'" 
+           class="cursor-pointer bg-gradient-to-r from-blue-500 to-blue-700 text-white p-8 rounded-xl shadow-lg transform hover:scale-105 transition duration-300">
+        <i class="fa-solid fa-building text-5xl mb-4"></i>
+        <h2 class="text-xl font-semibold">Placement Department</h2>
+        <p class="text-sm mt-2 text-blue-100">Manage companies, resumes, and placement activities</p>
+      </div>
+
+      <!-- Mentor Login -->
+      <div onclick="location.href='mentor_login.html'" 
+           class="cursor-pointer bg-gradient-to-r from-purple-500 to-purple-700 text-white p-8 rounded-xl shadow-lg transform hover:scale-105 transition duration-300">
+        <i class="fa-solid fa-chalkboard-teacher text-5xl mb-4"></i>
+        <h2 class="text-xl font-semibold">Mentor Login</h2>
+        <p class="text-sm mt-2 text-purple-100">Approve applications and provide student feedback</p>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>
